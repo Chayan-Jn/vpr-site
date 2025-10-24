@@ -1,8 +1,21 @@
 import {createBrowserRouter,RouterProvider} from 'react-router-dom'
 
+import HomePage from './HomePage'
+import Services from './Services'
+import Clients from './Clients'
+
 const router = createBrowserRouter([
   {
-    path:"/"
+    path:"/",
+    element:<HomePage/>
+  },
+  {
+    path:"/services",
+    element:<Services/>
+  },
+  {
+    path:"/clients",
+    element:<Clients/>
   }
 ])
 const App = ()=>{
