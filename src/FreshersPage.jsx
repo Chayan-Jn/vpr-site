@@ -21,7 +21,7 @@ const transitionDuration = 500;
 const clonesCount = 5;
 
 
-function App() {
+function FreshersPage() {
   const [visibleSlides, setVisibleSlides] = useState(4.5);
   const [currentIndex, setCurrentIndex] = useState(clonesCount);
   const [isTransitioning, setIsTransitioning] = useState(true);
