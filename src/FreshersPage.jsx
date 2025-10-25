@@ -17,8 +17,8 @@ const originalPosters = [
   { id: 7, src: posterImage1, title: 'Elegant Night Party III' }
 ];
 
-const transitionDuration = 500;
-const clonesCount = 5;
+const transitionDuration = 600;
+const clonesCount = 6;
 
 
 function FreshersPage() {
@@ -87,7 +87,7 @@ function FreshersPage() {
   }, [currentIndex, isTransitioning]); 
 
 
-  const centerIndex = Math.floor(currentIndex + visibleSlides / 2 - 1);
+  const centerIndex = Math.floor(currentIndex + visibleSlides / 2 -1 );
   return (
     <>
       <div className="container">
