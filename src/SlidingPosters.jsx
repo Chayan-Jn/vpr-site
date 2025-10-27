@@ -24,7 +24,7 @@ const SlidingPosters = () => {
     const handleMarqueeMouseLeave = () => setIsHovered(false)
 
     return (
-        <div className="poster-container">
+        <div className="poster-container ">
             <div className="poster-heading">Our Works</div>
             <div className="poster-wrapper">
                 <div className="poster-marquee">

@@ -10,7 +10,7 @@ const HomePage = () => {
   return (
     <>
       <Navbar />
-      <div className="wrapper">
+      <div className="wrapper bg-testgreen">
         <SearchBox />
         <HeroSection />
         <InfoBox />
