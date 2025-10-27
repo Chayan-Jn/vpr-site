@@ -14,4 +14,3 @@ npm run dev
 
 # If you get permission denied
 chmod +x node_modules/.bin/vite
-npm run dev
