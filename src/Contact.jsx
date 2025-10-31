@@ -35,7 +35,9 @@ const Contact = () => {
               {/* LOCATION TEXT BELOW MAP */}
               <div className="map-location">
                 <MapPin size={20} />
-                <span>Vaid PR, Saini, Sunpura, Greater Noida, Uttar Pradesh 203207</span>
+                <span>
+                  Vaid PR, Saini, Sunpura, Greater Noida, Uttar Pradesh 203207
+                </span>
               </div>
             </div>
 

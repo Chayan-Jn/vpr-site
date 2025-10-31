@@ -10,6 +10,21 @@ import {
   FaCode,
 } from "react-icons/fa";
 
+import image12 from "./assets/portfolio/image_12.png";
+import image13 from "./assets/portfolio/image_13.png";
+import image14 from "./assets/portfolio/image_14.jpg";
+import image15 from "./assets/portfolio/image_15.jpg";
+import image16 from "./assets/portfolio/image_16.jpg";
+import image17 from "./assets/portfolio/image_17.png";
+import image18 from "./assets/portfolio/image_18.png";
+import image19 from "./assets/portfolio/image_19.png";
+import image20 from "./assets/portfolio/image_20.png";
+import image21 from "./assets/portfolio/image_21.png";
+import image22 from "./assets/portfolio/image_22.png";
+import image23 from "./assets/portfolio/image_23.png";
+import image24 from "./assets/portfolio/image_24.png";
+import image25 from "./assets/portfolio/image_25.png";
+
 const Portfolio = () => {
   return (
     <div className="portfolio-container">
@@ -20,8 +35,6 @@ const Portfolio = () => {
   );
 };
 
-import image12 from "./assets/portfolio/image_12.png";
-import image13 from "./assets/portfolio/image_13.png";
 // ---------------- CLIENT WORKS ----------------
 
 const ClientWorksSection = () => {
@@ -38,11 +51,7 @@ const ClientWorksSection = () => {
       <div className="client-container">
         <div className="client-header">
           <h1 className="client-title">Client Works</h1>
-          <img
-            src={image13}
-            alt="Vet N Pet Logo"
-            className="client-logo"
-          />
+          <img src={image13} alt="Vet N Pet Logo" className="client-logo" />
         </div>
 
         <div className="client-subheading">
@@ -74,17 +83,6 @@ const ClientWorksSection = () => {
   );
 };
 
-
-import image14 from "./assets/portfolio/image_14.jpg";
-import image15 from "./assets/portfolio/image_15.jpg";
-import image16 from "./assets/portfolio/image_16.jpg";
-import image17 from "./assets/portfolio/image_17.png";
-import image18 from "./assets/portfolio/image_18.png";
-import image19 from "./assets/portfolio/image_19.png";
-import image20 from "./assets/portfolio/image_20.png";
-import image21 from "./assets/portfolio/image_21.png";
-import image22 from "./assets/portfolio/image_22.png";
-
 // ---------------- BINARY RECRUITMENT ----------------
 
 const BinaryRecruitmentSection = () => {
@@ -95,18 +93,17 @@ const BinaryRecruitmentSection = () => {
   const animationRef = useRef(null);
   const scrollSpeed = 1;
 
-const slides = [
-  { id: 1, src: image14, title: "Unlock Top Talent" },
-  { id: 2, src: image15, title: "Build Your Dream Team" },
-  { id: 3, src: image16, title: "Why Binary?" },
-  { id: 4, src: image17, title: "Services" },
-  { id: 5, src: image18, title: "Power Up Your Team" },
-  { id: 6, src: image19, title: "Looking For Best Talent" },
-  { id: 7, src: image20, title: "Hiring Process" },
-  { id: 8, src: image21, title: "Find The Best Talent" },
-  { id: 9, src: image22, title: "Partner With Binary" },
-];
-
+  const slides = [
+    { id: 1, src: image14, title: "Unlock Top Talent" },
+    { id: 2, src: image15, title: "Build Your Dream Team" },
+    { id: 3, src: image16, title: "Why Binary?" },
+    { id: 4, src: image17, title: "Services" },
+    { id: 5, src: image18, title: "Power Up Your Team" },
+    { id: 6, src: image19, title: "Looking For Best Talent" },
+    { id: 7, src: image20, title: "Hiring Process" },
+    { id: 8, src: image21, title: "Find The Best Talent" },
+    { id: 9, src: image22, title: "Partner With Binary" },
+  ];
 
   const loopSlides = [...slides, ...slides];
 
@@ -192,9 +189,7 @@ const slides = [
     </section>
   );
 };
-import image23 from "./assets/portfolio/image_23.png";
-import image24 from "./assets/portfolio/image_24.png";
-import image25 from "./assets/portfolio/image_25.png";
+
 // ---------------- MENU DESIGN ----------------
 
 const MenuDesignSection = () => {

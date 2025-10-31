@@ -12,7 +12,7 @@
   overflow: hidden;
 }
 
-/* Animated background pattern */
+/* Animated subtle SVG background pattern */
 .client-works-bg {
   position: absolute;
   inset: 0;
@@ -67,6 +67,7 @@
   width: 8rem;
   transition: transform 0.5s ease, filter 0.5s ease;
   filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
+  cursor: pointer;
 }
 
 .client-logo:hover {
@@ -143,7 +144,7 @@
   filter: brightness(1.1) contrast(1.1);
 }
 
-
+/* Gradient overlay when hovered */
 .client-showcase::after {
   content: "";
   position: absolute;
@@ -158,7 +159,7 @@
   opacity: 1;
 }
 
-
+/* Decorative blur circle */
 .client-decor {
   position: absolute;
   bottom: -2rem;
@@ -177,8 +178,6 @@
     display: block;
   }
 }
-
-
 
 /* === Animations === */
 @keyframes pulse {
@@ -279,14 +278,14 @@
 .binary-slider {
   display: flex;
   gap: 2rem;
-  overflow-x: auto; 
+  overflow-x: auto;
   scroll-behavior: smooth;
-  scrollbar-width: none; 
-  -ms-overflow-style: none; 
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 .binary-slider::-webkit-scrollbar {
-  display: none; 
+  display: none;
 }
 
 .binary-slide {
@@ -341,7 +340,7 @@
   overflow: hidden;
 }
 
-/* Animated Background Pattern */
+/* Subtle Animated Background Pattern */
 .menu-bg {
   position: absolute;
   inset: 0;
@@ -361,7 +360,7 @@
   text-align: center;
 }
 
-/*  Heading */
+/* Title / Heading */
 .menu-container h1 {
   font-size: 3rem;
   font-weight: 700;
@@ -406,7 +405,7 @@
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   position: relative;
   cursor: pointer;
-  flex: 1; 
+  flex: 1;
 }
 
 .menu-item:hover {
@@ -427,7 +426,7 @@
   transform: scale(1.05);
 }
 
-
+/* Purple overlay effect on hover */
 .menu-item::after {
   content: "";
   position: absolute;
@@ -442,35 +441,33 @@
   opacity: 1;
 }
 
-
+/* === Bottom Row Centered Item === */
 .menu-center {
   display: flex;
   justify-content: center;
-  gap: 2rem; 
+  gap: 2rem;
 }
 
 .menu-item.large {
-  flex: 1; 
-  max-width: 48%; 
+  flex: 1;
+  max-width: 48%;
 }
 
-
 html, body {
-  overflow-y: scroll;       
-  scrollbar-width: none;    
-  -ms-overflow-style: none; 
+  overflow-y: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 html::-webkit-scrollbar,
 body::-webkit-scrollbar {
-  display: none;            
+  display: none;
 }
-
 
 .portfolio-container,
 .client-works-section,
 .binary-section,
 .menu-section {
-  overflow-y: hidden !important;
-  overflow-x: hidden !important;
+  overflow-y: hidden ;
+  overflow-x: hidden ;
 }
