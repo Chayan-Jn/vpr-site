@@ -5,6 +5,7 @@ import Services from './Services'
 import Clients from './Clients'
 import Portfolio from './Portfolio'
 import AboutPage from './AboutPage';
+import Contact from './Contact.jsx'
 import './App.css'
 
 const router = createBrowserRouter([
@@ -31,6 +32,10 @@ const router = createBrowserRouter([
    {
     path: "/about",
     element: <AboutPage />, 
+  },
+     {
+    path: "/contact",
+    element: <Contact />, 
   }
 ])
 const App = ()=>{
