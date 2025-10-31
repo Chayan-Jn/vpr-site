@@ -51,7 +51,7 @@
 .client-title {
   font-size: 2.5rem;
   font-weight: 800;
-  color: #6b21a8;
+  color: rgb(255, 128, 0);
   font-family: 'Georgia', serif;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   margin-bottom: 1.5rem;
@@ -83,7 +83,7 @@
 .client-subheading h2 {
   font-size: 2rem;
   font-weight: 700;
-  color: #6b21a8;
+  color: #EFD6AC;
   display: inline-block;
   position: relative;
   padding-bottom: 0.75rem;
@@ -109,10 +109,11 @@
 .client-subheading p {
   margin-top: 1rem;
   font-size: 1.125rem;
-  color: #6b21a8;
+  color: #f79d5d;
   max-width: 650px;
   margin-left: auto;
   margin-right: auto;
+  font-weight: bold;
 }
 
 /* === Image Showcase === */
@@ -181,9 +182,12 @@
 
 /* === Animations === */
 @keyframes pulse {
-  0%, 100% {
+
+  0%,
+  100% {
     opacity: 0.1;
   }
+
   50% {
     opacity: 0.2;
   }
@@ -247,7 +251,7 @@
 
 .binary-container h1 {
   font-size: 2.5rem;
-  color: #6b21a8;
+  color: #EFD6AC;
   font-weight: bold;
 }
 
@@ -364,7 +368,7 @@
 .menu-container h1 {
   font-size: 3rem;
   font-weight: 700;
-  color: #6b21a8;
+  color: #EFD6AC;
   margin-bottom: 3rem;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
   animation: fade-in-down 0.8s ease both;
@@ -375,6 +379,7 @@
     opacity: 0;
     transform: translateY(-20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -453,7 +458,8 @@
   max-width: 48%;
 }
 
-html, body {
+html,
+body {
   overflow-y: scroll;
   scrollbar-width: none;
   -ms-overflow-style: none;
@@ -468,6 +474,6 @@ body::-webkit-scrollbar {
 .client-works-section,
 .binary-section,
 .menu-section {
-  overflow-y: hidden ;
-  overflow-x: hidden ;
+  overflow-y: hidden;
+  overflow-x: hidden;
 }
