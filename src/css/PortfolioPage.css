@@ -1,100 +1,443 @@
-/* @import "tailwindcss"; */
-/* This breaks other components */
-
-/* === Custom Animations === */
-@keyframes fadeInDown {
-  0% { opacity: 0; transform: translateY(-30px); }
-  100% { opacity: 1; transform: translateY(0); }
+/* === GLOBAL CONTAINER === */
+.portfolio-container {
+  min-height: 100vh;
+  background: #f9fafb;
 }
 
-@keyframes fadeIn {
-  0% { opacity: 0; }
-  100% { opacity: 1; }
+/* === CLIENT WORKS SECTION === */
+.client-works-section {
+  position: relative;
+  background: linear-gradient(to bottom, #4c1d95, #7e22ce, #ffffff);
+  padding: 5rem 0;
+  overflow: hidden;
 }
 
-@keyframes fadeInUp {
-  0% { opacity: 0; transform: translateY(30px); }
-  100% { opacity: 1; transform: translateY(0); }
+/* Animated subtle SVG background pattern */
+.client-works-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.1;
+  animation: pulse 3s infinite;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M30,30 Q50,10 70,30 T90,50 T70,70 T50,90 T30,70 T10,50 T30,30 Z' fill='none' stroke='%23c4a1ff' stroke-width='2'/></svg>");
+  background-size: 120px 120px;
 }
 
-/* === Custom Classes (replacements for Tailwind utilities) === */
-.text-4xl {
-  font-size: 3.4rem; 
-  line-height: 2.5rem;
+/* Container */
+.client-container {
+  position: relative;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  z-index: 10;
 }
 
-.text-5xl {
-  font-size: 4rem;
-  line-height: 1;
+/* === Header Section === */
+.client-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+  text-align: center;
 }
 
-.font-extrabold {
+@media (min-width: 1024px) {
+  .client-header {
+    flex-direction: row;
+    text-align: left;
+  }
+}
+
+.client-title {
+  font-size: 2.5rem;
   font-weight: 800;
-}
-
-.text-purple {
-  color: #140a1d; /* similar to Tailwind's purple-700 */
-}
-
-.font-serif {
-  font-family: serif;
-}
-
-.mb-6 {
+  color: #6b21a8;
+  font-family: 'Georgia', serif;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   margin-bottom: 1.5rem;
 }
 
-.lg\:mb-0 {
-  margin-bottom: 0;
+@media (min-width: 768px) {
+  .client-title {
+    font-size: 3rem;
+  }
 }
 
-.tracking-wide {
-  letter-spacing: 0.05em;
+.client-logo {
+  width: 8rem;
+  transition: transform 0.5s ease, filter 0.5s ease;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
+  cursor: pointer;
 }
 
-.drop-shadow-lg {
-  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+.client-logo:hover {
+  transform: scale(1.1) rotate(3deg);
 }
 
-.text-shadow-lg {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+/* === Subheading Section === */
+.client-subheading {
+  text-align: center;
+  margin-bottom: 2.5rem;
 }
 
-.hover\:shadow-3xl:hover {
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+.client-subheading h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #6b21a8;
+  display: inline-block;
+  position: relative;
+  padding-bottom: 0.75rem;
 }
 
-.scale-102 {
+@media (min-width: 768px) {
+  .client-subheading h2 {
+    font-size: 2.5rem;
+  }
+}
+
+.client-subheading h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(to right, #c084fc, #9333ea);
+  border-radius: 6px;
+}
+
+.client-subheading p {
+  margin-top: 1rem;
+  font-size: 1.125rem;
+  color: #6b21a8;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* === Image Showcase === */
+.client-showcase {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(107, 33, 168, 0.4);
+  transition: transform 0.7s ease, box-shadow 0.7s ease;
+  cursor: pointer;
+}
+
+.client-showcase:hover {
+  transform: scale(1.02);
+  box-shadow: 0 30px 60px -15px rgba(147, 51, 234, 0.5);
+}
+
+.client-showcase img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 20px;
+  transition: filter 0.7s ease;
+}
+
+.client-showcase:hover img {
+  filter: brightness(1.1) contrast(1.1);
+}
+
+/* Gradient overlay when hovered */
+.client-showcase::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  border-radius: 20px;
+}
+
+.client-showcase:hover::after {
+  opacity: 1;
+}
+
+/* Decorative blur circle */
+.client-decor {
+  position: absolute;
+  bottom: -2rem;
+  right: 2.5rem;
+  width: 7rem;
+  height: 7rem;
+  background: rgba(192, 132, 252, 0.3);
+  border-radius: 9999px;
+  filter: blur(30px);
+  animation: pulse 3s infinite;
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .client-decor {
+    display: block;
+  }
+}
+
+/* === PREVIEW MODAL === */
+.preview-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.preview-img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 2rem;
+  color: white;
+  font-size: 2.5rem;
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+}
+
+/* === BINARY RECRUITMENT === */
+.binary-section {
+  position: relative;
+  background: linear-gradient(to bottom, #4c1d95, #6b21a8, #ffffff);
+  padding: 4rem 0;
+  overflow: hidden;
+}
+
+
+.binary-container {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+  z-index: 10;
+}
+
+.binary-container h1 {
+  font-size: 2.5rem;
+  color: #6b21a8;
+  font-weight: bold;
+}
+
+.binary-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.binary-toggle button {
+  background: white;
+  color: #6b21a8;
+  border: 2px solid #6b21a8;
+  border-radius: 9999px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.binary-toggle button.active,
+.binary-toggle button:hover {
+  background: #6b21a8;
+  color: white;
+}
+
+.binary-slider {
+  display: flex;
+  gap: 2rem;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+-ms-overflow-style: none; /* IE/Edge */
+
+}
+
+.binary-slide {
+  flex-shrink: 0;
+  width: 500px;
+  height: 600px;
+  border-radius: 24px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+
+.binary-slide:hover {
+  transform: scale(1.05);
+}
+
+.binary-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.binary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.binary-grid-item {
+  border-radius: 24px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.binary-grid-item:hover {
   transform: scale(1.02);
 }
 
-.scale-103 {
-  transform: scale(1.03);
+.binary-grid-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-/* === Animation Utility Replacements === */
-.animate-fade-in-down {
-  animation: fadeInDown 1s ease-out;
+/* === MENU DESIGN SECTION === */
+.menu-section {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #4c1d95, #7e22ce, #ffffff);
+  padding: 4rem 0;
+  overflow: hidden;
 }
 
-.animate-fade-in {
-  animation: fadeIn 1.2s ease-out;
+/* Subtle Animated Background Pattern */
+.menu-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.1;
+  animation: pulse 3s infinite;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M30,30 Q50,10 70,30 T90,50 T70,70 T50,90 T30,70 T10,50 T30,30 Z' fill='none' stroke='%23c4a1ff' stroke-width='2'/></svg>");
+  background-size: 120px 120px;
 }
 
-.animate-fade-in-up {
-  animation: fadeInUp 1s ease-out;
+/* === Container === */
+.menu-container {
+  position: relative;
+  z-index: 10;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: center;
 }
 
-/* === Base Styles === */
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* Title / Heading */
+.menu-container h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #6b21a8;
+  margin-bottom: 3rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  animation: fade-in-down 0.8s ease both;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+@keyframes fade-in-down {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Rows === */
+.menu-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .menu-row {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+/* === Menu Item Cards === */
+.menu-item {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(107, 33, 168, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  cursor: pointer;
+  flex: 1; /* ✅ ensures equal width in row */
+}
+
+.menu-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(107, 33, 168, 0.35);
+}
+
+.menu-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menu-item:hover img {
+  transform: scale(1.05);
+}
+
+/* Purple overlay effect on hover */
+.menu-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(126, 34, 206, 0.3);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 20px;
+}
+
+.menu-item:hover::after {
+  opacity: 1;
+}
+
+/* === Bottom Row Centered Item === */
+.menu-center {
+  display: flex;
+  justify-content: center;
+  gap: 2rem; /* ✅ adds consistent spacing like top row */
+}
+
+.menu-item.large {
+  flex: 1; /* ✅ same flex behavior as top-row items */
+  max-width: 48%; /* ✅ visually aligns width to match two-item row */
+}
+
+
+.binary-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.1;
+  animation: pulse 3s infinite;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M30,30 Q50,10 70,30 T90,50 T70,70 T50,90 T30,70 T10,50 T30,30 Z' fill='none' stroke='%23c4a1ff' stroke-width='2'/></svg>");
+  background-size: 120px 120px;
 }
