@@ -13,11 +13,11 @@
 }
 
 .poster-heading {
-    font-size: 8rem;
+    font-size: 4.5rem;
     height: 30%;
     display: flex;
     padding-left: 2%;
-    padding-top: 2%;
+    padding-top: 5%;
     /* background-image: linear-gradient(to right, orangered, #0c0202);  */
     font-weight: bold;
     animation: flicker-heading 3s linear infinite;
