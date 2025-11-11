@@ -21,7 +21,7 @@ const transitionDuration = 600;
 const clonesCount = 6;
 
 
-function FreshersPage() {
+function FreshersPage(){
   const [visibleSlides, setVisibleSlides] = useState(4.5);
   const [currentIndex, setCurrentIndex] = useState(clonesCount);
   const [isTransitioning, setIsTransitioning] = useState(true);
@@ -36,7 +36,7 @@ function FreshersPage() {
     const handleResize = () => {
       if (window.innerWidth < 600) setVisibleSlides(1.2);
       else if (window.innerWidth < 900) setVisibleSlides(2.5);
-      else setVisibleSlides(4.5);
+      else setVisibleSlides(5.5);
     };
     window.addEventListener('resize', handleResize);
     handleResize();
@@ -85,13 +85,13 @@ function FreshersPage() {
     const slideInterval = setInterval(nextSlide, 4000);
     return () => clearInterval(slideInterval);
   }, [currentIndex, isTransitioning]); 
+  const columns = 3;
 
-
-  const centerIndex = Math.floor(currentIndex + visibleSlides / 2 -1 );
+  const centerIndex = Math.floor(currentIndex + visibleSlides / 2 -1);
   return (
     <>
       <div className="container">
-        <header><h1>Get ready to make memories that stay forever - Freshparty begins!</h1></header>
+        <header><h1>OUR NEW POSTER'S</h1></header>
       </div>
       <main>
         <section className="slider-section">
@@ -104,7 +104,7 @@ function FreshersPage() {
             }}
           >
             {posters.map((poster, index) => {
-              const isActive = index === centerIndex + 1;
+              const isActive = index === centerIndex+1;
               return (
                 <div
                   key={`${poster.id}-${index}`}
@@ -123,16 +123,24 @@ function FreshersPage() {
           <button onClick={nextSlide} className="slider-nav next-btn">&gt;</button>
         </section>
 
-        <section className="container poster-grid-container">
-          <h2>All POSTERS</h2>
-          <div className="grid">
-            {originalPosters.map((poster, index) => (
-              <div key={`${poster.id}-grid-${index}`} className="grid-item" onClick={() => setModalSrc(poster.src)}>
-                <img src={poster.src} alt={`Poster for ${poster.title}`} />
-              </div>
-            ))}
-          </div>
-        </section>
+       <section className="container poster-grid-container">
+      <h2>All POSTERS</h2>
+      <div className="grid">
+        {originalPosters.map((poster, index) => (
+          // 1. Wrap everything in a React.Fragment
+          // 2. Move the unique 'key' to the Fragment
+          <React.Fragment key={`${poster.id}-grid-${index}`}>
+            <div className="grid-item" onClick={() => setModalSrc(poster.src)}>
+              <img src={poster.src} alt={`Poster for ${poster.title}`} />
+            </div>
+
+            {/* 3. Your conditional logic is correct! It just needed to be inside the Fragment. */}
+            {/* This checks if the item is the last one in a row and adds the <hr> */}
+            {(index + 1) % columns === 0 && <hr className="row-divider" />}
+          </React.Fragment>
+        ))}
+      </div>
+    </section>
       </main>
       {modalSrc && (
         <div className="modal" onClick={() => setModalSrc(null)}>
@@ -140,6 +148,18 @@ function FreshersPage() {
           <img className="modal-content" src={modalSrc} alt="Full size" onClick={(e) => e.stopPropagation()} />
         </div>
       )}
+      <div className="feedback-section">
+      <h2 className="feedback-heading">Feedback</h2>
+      
+      <div className="testimonial-card">
+        <p className="testimonial-author">
+          Karan Mehta – Director, Mehta Jewels
+        </p>
+        <blockquote className="testimonial-text">
+          We've worked with agencies before, but Vaid PR brought a different level of personal touch. They didn't just run campaigns, they created experiences that our customers still remember.
+        </blockquote>
+      </div>
+    </div>
     </>
   );
 }
