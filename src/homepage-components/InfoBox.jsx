@@ -1,8 +1,13 @@
 import React from "react";
+import "../css/InfoBox.css";
 
 const InfoBox = () => {
   return (
-    <>
+    <div className="info-wrapper">
+      {/* 🔹 Background blue rectangle (new) */}
+      <div className="blue-bg"></div>
+
+      {/* 🔹 Purple InfoBox with text */}
       <div className="box">
         <div className="text">
           Vaid PR is a dynamic public relations agency dedicated to helping
@@ -12,11 +17,7 @@ const InfoBox = () => {
           growth.
         </div>
       </div>
-
-      <div className="border1"></div>
-      <div className="border2"></div>
-      <div className="border3"></div>
-    </>
+    </div>
   );
 };
 
