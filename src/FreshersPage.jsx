@@ -3,143 +3,110 @@ import React, { useState, useEffect, useRef, useMemo } from 'react';
 import posterImage1 from './assets/freshers/poster1.png'
 import posterImage2 from './assets/freshers/poster2.png'
 import posterImage3 from './assets/freshers/poster3.png'
+import posterImage3 from './assets/freshers/poster4.png'
+import posterImage3 from './assets/freshers/poster5.png'
+import posterImage3 from './assets/freshers/poster6.png'
 import './css/FreshersPage.css';
 
+// This is our original data. It remains unchanged.
 const originalPosters = [
   { id: 1, src: posterImage1, title: 'Elegant Night Party' },
   { id: 2, src: posterImage2, title: 'Neon City Freshers' },
-  { id: 4, src: posterImage1, title: 'Elegant Night Party II' },
   { id: 3, src: posterImage3, title: 'Retro Future Bash' },
-  { id: 5, src: posterImage2, title: 'Neon City Freshers II' },
-  { id: 6, src: posterImage3, title: 'Retro Future Bash II' },
-  { id: 8, src: posterImage2, title: 'Neon City Freshers III' },
-  { id: 9, src: posterImage3, title: 'Retro Future Bash III' },
-  { id: 7, src: posterImage1, title: 'Elegant Night Party III' }
+  { id: 4, src: posterImage4, title: 'Freshers at a college' },
+  { id: 5, src: posterImage5, title: 'at night show' },
+    { id: 6, src: posterImage6, title: 'enjoy the day' }
 ];
 
-const transitionDuration = 600;
-const clonesCount = 6;
-
-
-function FreshersPage() {
-  const [visibleSlides, setVisibleSlides] = useState(4.5);
-  const [currentIndex, setCurrentIndex] = useState(clonesCount);
-  const [isTransitioning, setIsTransitioning] = useState(true);
-  const sliderTrackRef = useRef(null);
-  const posters = useMemo(() => {
-    const startClones = originalPosters.slice(-clonesCount);
-    const endClones = originalPosters.slice(0, clonesCount);
-    return [...startClones, ...originalPosters, ...endClones];
-  }, []);
+function FreshersPage(){
+  // MODIFIED: All complex state for the slider is removed.
+  // We only keep the state for the modal pop-up.
   const [modalSrc, setModalSrc] = useState(null);
-  useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth < 600) setVisibleSlides(1.2);
-      else if (window.innerWidth < 900) setVisibleSlides(2.5);
-      else setVisibleSlides(4.5);
-    };
-    window.addEventListener('resize', handleResize);
-    handleResize();
-    return () => window.removeEventListener('resize', handleResize);
+
+  // MODIFIED: To create the seamless loop, we simply duplicate the array of posters.
+  // The CSS animation will handle the rest.
+  const posters = useMemo(() => {
+    return [...originalPosters, ...originalPosters];
   }, []);
-  const slideWidthPercentage = 100 / visibleSlides;
 
-  useEffect(() => {
-    if (currentIndex === clonesCount - 1 || currentIndex === posters.length - clonesCount) {
-      const timer = setTimeout(() => {
-        setIsTransitioning(false);
-        if (currentIndex === clonesCount - 1) {
-          setCurrentIndex(posters.length - clonesCount - 1);
-        } else if (currentIndex === posters.length - clonesCount) {
-          setCurrentIndex(clonesCount);
-        }
-      }, transitionDuration);
+  // REMOVED: All useEffects and functions like nextSlide/prevSlide are gone.
+  // The component is now much cleaner and more performant.
 
-      return () => clearTimeout(timer);
-    }
-  }, [currentIndex, posters.length]);
-  
- 
-  useEffect(() => {
-    if (!isTransitioning) {
-        
-        setTimeout(() => {
-            setIsTransitioning(true);
-        }, 50);
-    }
-  }, [isTransitioning]);
+  const columns = 3;
 
-
-  const nextSlide = () => {
-    if (!isTransitioning && currentIndex === posters.length - clonesCount) return;
-    setCurrentIndex(prev => prev + 1);
-  };
-
-  const prevSlide = () => {
-    if (!isTransitioning && currentIndex === clonesCount) return; 
-    setCurrentIndex(prev => prev - 1);
-  };
- 
-
-  useEffect(() => {
-    const slideInterval = setInterval(nextSlide, 4000);
-    return () => clearInterval(slideInterval);
-  }, [currentIndex, isTransitioning]); 
-
-
-  const centerIndex = Math.floor(currentIndex + visibleSlides / 2 -1 );
   return (
     <>
       <div className="container">
-        <header><h1>Get ready to make memories that stay forever - Freshparty begins!</h1></header>
+        <header>
+          <h1>OUR NEW POSTER'S</h1>
+        </header>
       </div>
       <main>
         <section className="slider-section">
-          <div
-            ref={sliderTrackRef}
-            className="slider-track"
-            style={{
-              transform: `translateX(-${currentIndex * slideWidthPercentage}%)`,
-              transition: isTransitioning ? `transform ${transitionDuration}ms cubic-bezier(0.22, 1, 0.36, 1)` : 'none'
-            }}
-          >
-            {posters.map((poster, index) => {
-              const isActive = index === centerIndex + 1;
-              return (
-                <div
-                  key={`${poster.id}-${index}`}
-                  className={`slide ${isActive ? 'slide-active' : ''}`}
-                  onClick={() => setModalSrc(poster.src)}
-                >
-                  <div className="slide-content">
-                    <img src={poster.src} alt={`Poster for ${poster.title}`} />
-                  </div>
+          {/* MODIFIED: The slider track no longer needs inline styles. 
+              CSS handles all the animation. */}
+          <div className="slider-track">
+            {posters.map((poster, index) => (
+              <div
+                // Use a combination of id and index for a unique key
+                key={`${poster.id}-${index}`}
+                // MODIFIED: The active class is removed. All slides are styled the same.
+                className="slide"
+                onClick={() => setModalSrc(poster.src)}
+              >
+                <div className="slide-content">
+                  <img src={poster.src} alt={`Poster for ${poster.title}`} />
                 </div>
-              );
-            })}
+              </div>
+            ))}
           </div>
-          
-          <button onClick={prevSlide} className="slider-nav prev-btn">&lt;</button>
-          <button onClick={nextSlide} className="slider-nav next-btn">&gt;</button>
+          {/* The navigation buttons have been removed from the JSX */}
         </section>
 
+        {/* --- THE REST OF YOUR COMPONENT IS UNCHANGED --- */}
         <section className="container poster-grid-container">
           <h2>All POSTERS</h2>
           <div className="grid">
             {originalPosters.map((poster, index) => (
-              <div key={`${poster.id}-grid-${index}`} className="grid-item" onClick={() => setModalSrc(poster.src)}>
-                <img src={poster.src} alt={`Poster for ${poster.title}`} />
-              </div>
+              <React.Fragment key={`${poster.id}-grid-${index}`}>
+                <div
+                  className="grid-item"
+                  onClick={() => setModalSrc(poster.src)}
+                >
+                  <img src={poster.src} alt={`Poster for ${poster.title}`} />
+                </div>
+                {(index + 1) % columns === 0 && <hr className="row-divider" />}
+              </React.Fragment>
             ))}
           </div>
         </section>
       </main>
+
       {modalSrc && (
         <div className="modal" onClick={() => setModalSrc(null)}>
           <span className="close-button">&times;</span>
-          <img className="modal-content" src={modalSrc} alt="Full size" onClick={(e) => e.stopPropagation()} />
+          <img
+            className="modal-content"
+            src={modalSrc}
+            alt="Full size"
+            onClick={(e) => e.stopPropagation()}
+          />
         </div>
       )}
+
+      <div className="feedback-section">
+        <h2 className="feedback-heading">Feedback</h2>
+        <div className="testimonial-card">
+          <p className="testimonial-author">
+            Karan Mehta – Director, Mehta Jewels
+          </p>
+          <blockquote className="testimonial-text">
+            We've worked with agencies before, but Vaid PR brought a different
+            level of personal touch. They didn't just run campaigns, they created
+            experiences that our customers still remember.
+          </blockquote>
+        </div>
+      </div>
     </>
   );
 }
