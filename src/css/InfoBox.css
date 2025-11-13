@@ -24,9 +24,9 @@
   z-index: 5;
   box-shadow: 0 15px 60px rgba(0, 0, 0, 0.5);
   display: flex;
-  align-items: center;
+  align-items: start;
   justify-content: center;
-  animation: fadeInUp 1.2s ease;
+  /* animation: fadeInUp 1.2s ease; */
   transform: translateY(200px); /* lowers box by 40px */
 }
 
