@@ -7,7 +7,8 @@ import Portfolio from './Portfolio';
 import AboutPage from './AboutPage';
 import Contact from './Contact';
 import AllPages from './AllPages'
-import './App.css';
+import "./css/App.css";
+
 
 const router = createBrowserRouter([
   {

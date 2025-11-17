@@ -4,7 +4,8 @@ import Clients from './Clients'
 import Portfolio from './Portfolio'
 import AboutPage from './AboutPage'
 import Contact from './Contact'
-import './App.css'
+import "./css/App.css";
+
 
 const AllSections = () => {
   return (

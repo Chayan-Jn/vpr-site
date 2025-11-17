@@ -1,11 +1,11 @@
 // FreshersPage.jsx (Updated)
-import React, { useState, useEffect, useRef, useMemo } from 'react';
+import React, { useState,useMemo } from 'react';
 import posterImage1 from './assets/freshers/poster1.png'
 import posterImage2 from './assets/freshers/poster2.png'
 import posterImage3 from './assets/freshers/poster3.png'
-import posterImage3 from './assets/freshers/poster4.png'
-import posterImage3 from './assets/freshers/poster5.png'
-import posterImage3 from './assets/freshers/poster6.png'
+import posterImage4 from './assets/freshers/poster4.jpeg'
+import posterImage5 from './assets/freshers/poster5.jpeg'
+import posterImage6 from './assets/freshers/poster6.jpeg'
 import './css/FreshersPage.css';
 
 // This is our original data. It remains unchanged.
