@@ -1,20 +1,17 @@
 import React, { useState, useEffect } from "react";
 import "../css/App.css";
 
-
-
 const Header = () => {
   const brandMain = "Vaid PR";
   const colors = ["#FFD700", "#00FFFF", "#FF4D94", "#33FF99", "#FFA500"]; // 5 colors
   const [colorIndex, setColorIndex] = useState(0);
 
   useEffect(() => {
-    // Change color each time the animation completes
     const interval = setInterval(() => {
       setColorIndex(prev => (prev + 1) % colors.length);
-    }, 6000); // match animation duration in CSS
+    }, 6000); 
     return () => clearInterval(interval);
-  }, [colors.length]);
+  }, []);
 
   return (
     <header className="header-advanced">

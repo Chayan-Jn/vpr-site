@@ -6,7 +6,6 @@ import AboutPage from './AboutPage'
 import Contact from './Contact'
 import "./css/App.css";
 
-
 const AllSections = () => {
   return (
     <div>
