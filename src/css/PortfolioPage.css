@@ -51,7 +51,7 @@
 .client-title {
   font-size: 2.5rem;
   font-weight: 800;
-  color: rgb(255, 128, 0);
+  color: #fff;
   font-family: 'Georgia', serif;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   margin-bottom: 1.5rem;
@@ -109,12 +109,14 @@
 .client-subheading p {
   margin-top: 1rem;
   font-size: 1.125rem;
-  color: #f79d5d;
+  color: #d3d3d3; /* light grey */
   max-width: 650px;
   margin-left: auto;
   margin-right: auto;
-  font-weight: bold;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300; /* Roboto Light */
 }
+
 
 /* === Image Showcase === */
 .client-showcase {
@@ -251,7 +253,7 @@
 
 .binary-container h1 {
   font-size: 2.5rem;
-  color: #EFD6AC;
+  color:#fff;
   font-weight: bold;
 }
 
@@ -366,9 +368,9 @@
 
 /* Title / Heading */
 .menu-container h1 {
-  font-size: 3rem;
+  font-size: 2.5rem;
   font-weight: 700;
-  color: #EFD6AC;
+  color: #fff;
   margin-bottom: 3rem;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
   animation: fade-in-down 0.8s ease both;
@@ -477,3 +479,4 @@ body::-webkit-scrollbar {
   overflow-y: hidden;
   overflow-x: hidden;
 }
+

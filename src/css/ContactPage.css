@@ -38,8 +38,8 @@ html, body {
 
 /* === HEADING === */
 .contact-heading {
-  font-size: 2.3rem;
-  font-weight: 700;
+  font-size: 2.6rem;
+  font-weight: 800;
   text-align: center;
   color: #fff;
   letter-spacing: 1.2px;
@@ -64,7 +64,7 @@ html, body {
   justify-content: center;
   align-items: stretch;
   flex-wrap: wrap;
-  gap: 40px;
+  gap: 50px;
   flex-grow: 1;
 }
 
@@ -93,7 +93,7 @@ html, body {
 .map-container iframe {
   display: block;
   width: 100%;
-  height: 470px;
+  height: 480px;
   border-radius: 18px;
   flex-shrink: 0;
 }
@@ -104,10 +104,12 @@ html, body {
   align-items: center;
   justify-content: center;
   color: #fff;
-  margin-top: 15px;
+  margin-top: 11px;
   font-size: 0.95rem;
   gap: 8px;
   padding-bottom: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 /* === NEWSLETTER BOX === */
@@ -149,29 +151,30 @@ html, body {
 
 .newsletter-input {
   width: 100%;
-  padding: 14px 20px;
+  padding: 18px 22px;
   border: none;
   border-radius: 25px;
   background: #fff;
   color: #333;
-  font-size: 0.95rem;
+  font-size: 1rem;
   outline: none;
 }
 
 .newsletter-btn {
-  background: linear-gradient(135deg, #2c1f94, #8e6de0);
+  background: gold;
   width: 100%;
-  color: #fff;
+  color: #2c1f94;
   padding: 14px;
   border-radius: 25px;
   border: none;
   cursor: pointer;
-  font-weight: 600;
+  font-weight: 700;
   transition: all 0.3s ease;
 }
 
 .newsletter-btn:hover {
-  background: linear-gradient(135deg, #4b31c1, #b095ff);
+  background: #a57bff;
+  color: #fff;
   transform: scale(1.03);
 }
 
@@ -193,6 +196,8 @@ html, body {
   text-align: center;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   max-width: 360px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .info-card:hover {
@@ -206,9 +211,31 @@ html, body {
 }
 
 .info-card h4 {
-  font-size: 1.15rem;
+  font-size: 1.3rem;
   color: #fff;
   margin-bottom: 10px;
+}
+.info-card h4:hover{
+  color: #d1c1ff;        /* change color on hover */
+  transition: color 0.2s ease;
+}
+/* Success message */
+.success-message {
+  color: #7fff7f;
+  font-size: 1rem;
+  margin-top: -10px;
+}
+
+/* Clickable contact info styles */
+.info-card h4 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Hover effect instead of underline */
+.info-card h4:hover a {
+  color: #d1c1ff;        /* change color on hover */
+  transition: color 0.2s ease;
 }
 
 .info-card p {
