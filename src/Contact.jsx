@@ -22,19 +22,15 @@ const Contact = () => {
               <iframe
                 title="Vaid PR Location"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3516.747165930796!2d77.50588427471355!3d28.470580791229295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cc17c6e55b1c1%3A0xa6db438412d7dbd7!2sVaid%20PR%2C%20Saini%2C%20Sunpura%2C%20Greater%20Noida%2C%20Uttar%20Pradesh%20203207!5e0!3m2!1sen!2sin!4v1730278132302!5m2!1sen!2sin"
-                width="100%"
-                height="480"
-                style={{ border: "0", borderRadius: "20px" }}
                 loading="lazy"
               ></iframe>
 
               <div className="map-location">
-                <MapPin size={20} />
-                <span>
-                  Vaid PR, Saini, Sunpura, Greater Noida, Uttar Pradesh 203207
-                </span>
+                <MapPin size={18} />
+                <span>Vaid PR, Saini, Sunpura, Greater Noida, Uttar Pradesh 203207</span>
               </div>
             </div>
+
 
             {/* NEWSLETTER */}
             <div className="newsletter-box">
