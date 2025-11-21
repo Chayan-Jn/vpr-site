@@ -15,7 +15,8 @@
 }
 
 /* Prevent unwanted scroll space */
-html, body {
+html,
+body {
   margin: 0;
   padding: 0;
   height: 150vh;
@@ -61,7 +62,7 @@ html, body {
 /* === MAIN CONTENT (MAP + NEWSLETTER) === */
 .contact-content {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: stretch;
   flex-wrap: wrap;
   gap: 50px;
@@ -176,15 +177,19 @@ html, body {
 }
 
 .newsletter-btn {
-  background: gold;
+
   width: 100%;
-  color: #2c1f94;
-  padding: 14px;
-  border-radius: 25px;
-  border: none;
-  cursor: pointer;
+  height: 14%;
   font-weight: 700;
   transition: all 0.3s ease;
+  background: linear-gradient(90deg, #5f25d1, #b785ff);
+  border: none;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 1rem;
 }
 
 .newsletter-btn:hover {
@@ -230,10 +235,13 @@ html, body {
   color: #fff;
   margin-bottom: 10px;
 }
-.info-card h4:hover{
-  color: #d1c1ff;        /* change color on hover */
+
+.info-card h4:hover {
+  color: #d1c1ff;
+  /* change color on hover */
   transition: color 0.2s ease;
 }
+
 /* Success message */
 .success-message {
   color: #7fff7f;
@@ -249,7 +257,8 @@ html, body {
 
 /* Hover effect instead of underline */
 .info-card h4:hover a {
-  color: #d1c1ff;        /* change color on hover */
+  color: #d1c1ff;
+  /* change color on hover */
   transition: color 0.2s ease;
 }
 
