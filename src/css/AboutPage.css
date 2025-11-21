@@ -1,20 +1,21 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap');
 
 .about-container {
   background: linear-gradient(135deg, #9367C9 0%, #7a4fb8 100%);
   min-height: 100vh;
-  padding: 60px 20px;
+  padding: 80px 20px;
   color: #ffffff;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'Roboto', sans-serif;
 }
-
 
 .about-container section {
   max-width: 1100px;
-  margin: 0 auto 60px;
+  margin: 0 auto 80px;
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(10px);
   border-radius: 20px;
-  padding: 50px 40px;
+  padding: 60px 50px;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
   border: 1px solid rgba(255, 255, 255, 0.18);
   animation: fadeInUp 0.6s ease-out;
@@ -31,11 +32,11 @@
   }
 }
 
-/* Headings */
 .about-container h1 {
-  font-size: 2.8rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 3.2rem;
   font-weight: 700;
-  margin-bottom: 25px;
+  margin-bottom: 30px;
   line-height: 1.3;
   text-align: center;
   color: #ffffff;
@@ -43,13 +44,14 @@
 }
 
 .about-container h2 {
-  font-size: 2.2rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
   font-weight: 600;
-  margin-bottom: 30px;
+  margin-bottom: 35px;
   color: #ffffff;
   text-align: center;
   position: relative;
-  padding-bottom: 15px;
+  padding-bottom: 20px;
 }
 
 .about-container h2::after {
@@ -65,37 +67,40 @@
 }
 
 .about-container h3 {
-  font-size: 1.6rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.8rem;
   font-weight: 600;
   margin-bottom: 10px;
   color: #ffd700;
 }
 
-/* Paragraph Styling */
+
 .about-container p {
-  font-size: 1.1rem;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.15rem;
   line-height: 1.8;
   margin-bottom: 20px;
-  color: #f0f0f0;
+  color: #f5f5f5;
   text-align: justify;
 }
 
-/* Lists */
+
 .about-container ul,
 .about-container ol {
-  margin: 25px 0;
+  margin: 30px 0;
   padding-left: 0;
   list-style: none;
 }
 
 .about-container ul li,
 .about-container ol li {
-  font-size: 1.05rem;
-  line-height: 1.7;
-  margin-bottom: 18px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
   padding-left: 35px;
   position: relative;
-  color: #f0f0f0;
+  color: #f5f5f5;
 }
 
 .about-container ul li::before {
@@ -120,7 +125,7 @@
   position: absolute;
   left: 0;
   background: linear-gradient(135deg, #ffd700, #ffed4e);
-  color: #9367C9;
+  color: #7a4fb8;
   width: 28px;
   height: 28px;
   border-radius: 50%;
@@ -137,18 +142,18 @@
   font-weight: 600;
 }
 
-/* Founders Section */
+
 .founders-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 40px;
-  margin-top: 40px;
+  gap: 50px;
+  margin-top: 45px;
 }
 
 .founder-card {
   background: rgba(255, 255, 255, 0.15);
   border-radius: 15px;
-  padding: 30px;
+  padding: 35px;
   text-align: center;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   border: 2px solid rgba(255, 255, 255, 0.2);
@@ -171,13 +176,13 @@
 
 .founder-card h3 {
   margin-bottom: 8px;
-  font-size: 1.8rem;
+  font-size: 1.9rem;
 }
 
 .founder-card .role {
   color: #ffd700;
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 1.05rem;
   margin-bottom: 15px;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -185,32 +190,33 @@
 
 .founder-card p {
   text-align: center;
-  font-size: 1rem;
-  line-height: 1.6;
+  font-size: 1.05rem;
+  line-height: 1.7;
   color: #f5f5f5;
 }
 
-/* Button Styling */
+
 .work-button {
   background: linear-gradient(135deg, #ffd700, #ffed4e);
-  color: #9367C9;
-  font-size: 1.2rem;
+  color: #7a4fb8;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.3rem;
   font-weight: 700;
-  padding: 16px 50px;
+  padding: 20px 60px;
   border: none;
   border-radius: 50px;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+  box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);
   display: block;
-  margin: 30px auto 0;
+  margin: 35px auto 0;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 1.5px;
 }
 
 .work-button:hover {
-  transform: scale(1.05);
-  box-shadow: 0 8px 30px rgba(255, 215, 0, 0.6);
+  transform: scale(1.08);
+  box-shadow: 0 10px 35px rgba(255, 215, 0, 0.6);
   background: linear-gradient(135deg, #ffed4e, #ffd700);
 }
 
@@ -218,62 +224,67 @@
   transform: scale(0.98);
 }
 
-/* Responsive Design */
+
 @media (max-width: 768px) {
   .about-container {
-    padding: 40px 15px;
+    padding: 50px 15px;
   }
 
   .about-container section {
-    padding: 35px 25px;
-    margin-bottom: 40px;
+    padding: 40px 30px;
+    margin-bottom: 50px;
   }
 
   .about-container h1 {
+    font-size: 2.3rem;
+  }
+
+  .about-container h2 {
     font-size: 2rem;
+  }
+
+  .about-container h3 {
+    font-size: 1.5rem;
+  }
+
+  .about-container p,
+  .about-container ul li,
+  .about-container ol li {
+    font-size: 1.05rem;
+    text-align: left;
+  }
+
+  .founders-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .work-button {
+    font-size: 1.1rem;
+    padding: 18px 45px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-container h1 {
+    font-size: 1.8rem;
   }
 
   .about-container h2 {
     font-size: 1.7rem;
   }
 
-  .about-container h3 {
-    font-size: 1.4rem;
-  }
-
-  .about-container p,
-  .about-container ul li,
-  .about-container ol li {
-    font-size: 1rem;
-    text-align: left;
-  }
-
-  .founders-container {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-
-  .work-button {
-    font-size: 1rem;
-    padding: 14px 40px;
-  }
-}
-
-@media (max-width: 480px) {
-  .about-container h1 {
-    font-size: 1.6rem;
-  }
-
-  .about-container h2 {
-    font-size: 1.5rem;
-  }
-
   .about-container section {
-    padding: 25px 20px;
+    padding: 30px 20px;
   }
 
   .founder-card img {
     width: 120px;
     height: 120px;
+  }
+
+  .work-button {
+    font-size: 1rem;
+    padding: 16px 40px;
   }
 }
