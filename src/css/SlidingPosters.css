@@ -92,3 +92,30 @@
     box-shadow: 5px 5px 10px black;
     transform: translateY(-5%);
 }
+
+
+
+@media (max-width:720px) {
+    .poster-container{
+        height: 70vh;
+    }
+    .poster-img {
+        max-height: 75%;
+        max-width: 24vh;
+        margin-right: 2vw;
+        border-radius: 15px;
+    }
+    .poster-marquee{
+        align-items: flex-start;
+    }
+
+    .poster-heading{
+        font-size: min(15vw,3.5rem);
+        margin-right: 1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .poster-img:hover {
+        transform: translateY(5%);
+    }
+}
