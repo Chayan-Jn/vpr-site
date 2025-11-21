@@ -21,6 +21,7 @@
     /* background-image: linear-gradient(to right, orangered, #0c0202);  */
     font-weight: bold;
     animation: flicker-heading 3s linear infinite;
+    font-family:  'Poppins', 'Montserrat',sans-serif;
 }
 
 @keyframes flicker-heading {
