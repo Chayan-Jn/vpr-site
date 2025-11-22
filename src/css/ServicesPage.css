@@ -361,3 +361,13 @@ body {
   background-clip: text;
   color: transparent;
 }
+
+.footer-links a {
+  color: #3e2b6b;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}

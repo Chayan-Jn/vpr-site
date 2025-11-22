@@ -16,9 +16,9 @@ const Footer = () => {
       </p>
 
       <div className="footer-links">
-        <p>🌐 www.vaidpr.com</p>
-        <p>📧 info@vaidpr.com</p>
-        <p>📞 +91 8130573690</p>
+        <p>🌐 <a href="https://www.vaidpr.com" target="_blank" rel="noreferrer">www.vaidpr.com</a></p>
+        <p>📧 <a href="mailto:info@vaidpr.com">info@vaidpr.com</a></p>
+        <p>📞 <a href="tel:+918130573690">+91 8130573690</a></p>
       </div>
     </motion.footer>
   );
