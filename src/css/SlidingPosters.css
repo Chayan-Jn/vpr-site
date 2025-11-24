@@ -9,8 +9,7 @@
     position: relative;
     display: flex;
     flex-direction: column;
-    background: linear-gradient(120deg, plum, white, plum);
-    margin-bottom: 1rem;
+    background: linear-gradient(0deg, white, plum, white);
 }
 
 .poster-heading {

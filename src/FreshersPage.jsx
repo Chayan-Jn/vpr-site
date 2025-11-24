@@ -1,4 +1,3 @@
-// FreshersPage.jsx (Updated)
 import React, { useState,useMemo } from 'react';
 import posterImage1 from './assets/freshers/poster1.png'
 import posterImage2 from './assets/freshers/poster2.png'
@@ -8,7 +7,7 @@ import posterImage5 from './assets/freshers/poster5.jpeg'
 import posterImage6 from './assets/freshers/poster6.jpeg'
 import './css/FreshersPage.css';
 
-// This is our original data. It remains unchanged.
+
 const originalPosters = [
   { id: 1, src: posterImage1, title: 'Elegant Night Party' },
   { id: 2, src: posterImage2, title: 'Neon City Freshers' },
@@ -35,7 +34,7 @@ function FreshersPage(){
   const columns = 3;
 
   return (
-    <>
+    <div className="freshers-page">
       <div className="container">
         <header>
           <h1>OUR NEW POSTER'S</h1>
@@ -107,7 +106,7 @@ function FreshersPage(){
           </blockquote>
         </div>
       </div>
-    </>
+    </div>
   );
 }
 
