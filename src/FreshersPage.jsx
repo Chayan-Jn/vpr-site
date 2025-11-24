@@ -1,5 +1,5 @@
 // FreshersPage.jsx (Updated)
-import React, { useState, useEffect, useRef, useMemo } from 'react';
+import React, { useState,useMemo } from 'react';
 import posterImage1 from './assets/freshers/poster1.png'
 import posterImage2 from './assets/freshers/poster2.png'
 import posterImage3 from './assets/freshers/poster3.png'

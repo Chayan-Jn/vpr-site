@@ -15,7 +15,8 @@
 }
 
 /* Prevent unwanted scroll space */
-html, body {
+html,
+body {
   margin: 0;
   padding: 0;
   height: 150vh;
@@ -38,8 +39,8 @@ html, body {
 
 /* === HEADING === */
 .contact-heading {
-  font-size: 2.3rem;
-  font-weight: 700;
+  font-size: 2.6rem;
+  font-weight: 800;
   text-align: center;
   color: #fff;
   letter-spacing: 1.2px;
@@ -61,73 +62,90 @@ html, body {
 /* === MAIN CONTENT (MAP + NEWSLETTER) === */
 .contact-content {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: stretch;
   flex-wrap: wrap;
-  gap: 40px;
+  gap: 50px;
   flex-grow: 1;
 }
 
 /* === MAP CONTAINER === */
-.map-container {
-  flex: 1;
-  min-width: 350px;
-  max-width: 550px;
-  background: linear-gradient(135deg, #2c1f94, #a780ff);
-  border-radius: 25px;
-  padding: 6px;
-  box-shadow: 0 0 35px rgba(90, 45, 165, 0.6);
-  overflow: hidden;
-  transition: all 0.4s ease;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  height: 520px;
-}
+
 
 .map-container:hover {
   transform: scale(1.02);
   box-shadow: 0 0 55px rgba(153, 102, 255, 0.8);
 }
 
-.map-container iframe {
-  display: block;
-  width: 100%;
-  height: 470px;
-  border-radius: 18px;
-  flex-shrink: 0;
+
+
+
+
+.map-container {
+  flex: 1.4;
+  min-width: 380px;
+  max-width: 800px;
+  background: linear-gradient(135deg, #2c1f94, #a780ff);
+  border-radius: 25px;
+  padding: 0;
+  box-shadow: 0 0 35px rgba(90, 45, 165, 0.6);
+  overflow: hidden;
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 650px;
 }
+
+
+
+
+
+.map-container iframe {
+  min-width: 380px;
+  max-width: 800px;
+  height: 650px;
+  flex-grow: 1;
+  border: none;
+  border-radius: 0;      /* IMPORTANT: removes extra width feel */
+  display: block;        /* removes hidden inline spacing */
+}
+
+
+
 
 /* === MAP LOCATION TEXT === */
 .map-location {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #fff;
-  margin-top: 15px;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.2);
   font-size: 0.95rem;
+  color: white;
+  display: flex;
   gap: 8px;
-  padding-bottom: 5px;
+  justify-content: center;
+  align-items: center;
 }
+
 
 /* === NEWSLETTER BOX === */
 .newsletter-box {
-  flex: 1;
-  min-width: 350px;
-  max-width: 550px;
+  flex: 1.4;                    /* SAME AS MAP */
+  min-width: 250px;             /* SAME AS MAP */
+  max-width: 550px;             /* SAME AS MAP */
+  height: 650px;                /* SAME AS MAP */
   background: rgba(14, 2, 104, 0.92);
   padding: 60px 50px;
   border-radius: 25px;
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: center;      /* ALIGN LIKE MAP */
   align-items: center;
   text-align: center;
   gap: 25px;
-  height: 520px;
   transition: all 0.4s ease;
 }
+
 
 /* === Hover Effect for Newsletter Box === */
 .newsletter-box:hover {
@@ -149,29 +167,34 @@ html, body {
 
 .newsletter-input {
   width: 100%;
-  padding: 14px 20px;
+  padding: 18px 22px;
   border: none;
   border-radius: 25px;
   background: #fff;
   color: #333;
-  font-size: 0.95rem;
+  font-size: 1rem;
   outline: none;
 }
 
 .newsletter-btn {
-  background: linear-gradient(135deg, #2c1f94, #8e6de0);
+
   width: 100%;
-  color: #fff;
-  padding: 14px;
-  border-radius: 25px;
-  border: none;
-  cursor: pointer;
-  font-weight: 600;
+  height: 14%;
+  font-weight: 700;
   transition: all 0.3s ease;
+  background: linear-gradient(90deg, #5f25d1, #b785ff);
+  border: none;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 1rem;
 }
 
 .newsletter-btn:hover {
-  background: linear-gradient(135deg, #4b31c1, #b095ff);
+  background: #a57bff;
+  color: #fff;
   transform: scale(1.03);
 }
 
@@ -193,6 +216,8 @@ html, body {
   text-align: center;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   max-width: 360px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .info-card:hover {
@@ -206,9 +231,35 @@ html, body {
 }
 
 .info-card h4 {
-  font-size: 1.15rem;
+  font-size: 1.3rem;
   color: #fff;
   margin-bottom: 10px;
+}
+
+.info-card h4:hover {
+  color: #d1c1ff;
+  /* change color on hover */
+  transition: color 0.2s ease;
+}
+
+/* Success message */
+.success-message {
+  color: #7fff7f;
+  font-size: 1rem;
+  margin-top: -10px;
+}
+
+/* Clickable contact info styles */
+.info-card h4 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Hover effect instead of underline */
+.info-card h4:hover a {
+  color: #d1c1ff;
+  /* change color on hover */
+  transition: color 0.2s ease;
 }
 
 .info-card p {
