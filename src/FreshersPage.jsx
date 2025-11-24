@@ -7,7 +7,6 @@ import posterImage5 from './assets/freshers/poster5.jpeg'
 import posterImage6 from './assets/freshers/poster6.jpeg'
 import './css/FreshersPage.css';
 
-
 const originalPosters = [
   { id: 1, src: posterImage1, title: 'Elegant Night Party' },
   { id: 2, src: posterImage2, title: 'Neon City Freshers' },
@@ -18,18 +17,11 @@ const originalPosters = [
 ];
 
 function FreshersPage(){
-  // MODIFIED: All complex state for the slider is removed.
-  // We only keep the state for the modal pop-up.
   const [modalSrc, setModalSrc] = useState(null);
-
-  // MODIFIED: To create the seamless loop, we simply duplicate the array of posters.
-  // The CSS animation will handle the rest.
   const posters = useMemo(() => {
     return [...originalPosters, ...originalPosters];
   }, []);
 
-  // REMOVED: All useEffects and functions like nextSlide/prevSlide are gone.
-  // The component is now much cleaner and more performant.
 
   const columns = 3;
 
@@ -42,36 +34,24 @@ function FreshersPage(){
       </div>
       <main>
         <section className="slider-section">
-          {/* MODIFIED: The slider track no longer needs inline styles. 
-              CSS handles all the animation. */}
+  
           <div className="slider-track">
             {posters.map((poster, index) => (
-              <div
-                // Use a combination of id and index for a unique key
-                key={`${poster.id}-${index}`}
-                // MODIFIED: The active class is removed. All slides are styled the same.
-                className="slide"
-                onClick={() => setModalSrc(poster.src)}
-              >
+              <div key={`${poster.id}-${index}`}   className="slide" onClick={() => setModalSrc(poster.src)}>
                 <div className="slide-content">
                   <img src={poster.src} alt={`Poster for ${poster.title}`} />
                 </div>
               </div>
             ))}
           </div>
-          {/* The navigation buttons have been removed from the JSX */}
+    
         </section>
-
-        {/* --- THE REST OF YOUR COMPONENT IS UNCHANGED --- */}
         <section className="container poster-grid-container">
           <h2>All POSTERS</h2>
           <div className="grid">
             {originalPosters.map((poster, index) => (
               <React.Fragment key={`${poster.id}-grid-${index}`}>
-                <div
-                  className="grid-item"
-                  onClick={() => setModalSrc(poster.src)}
-                >
+                <div className="grid-item" onClick={() => setModalSrc(poster.src)}>
                   <img src={poster.src} alt={`Poster for ${poster.title}`} />
                 </div>
                 {(index + 1) % columns === 0 && <hr className="row-divider" />}
@@ -84,12 +64,7 @@ function FreshersPage(){
       {modalSrc && (
         <div className="modal" onClick={() => setModalSrc(null)}>
           <span className="close-button">&times;</span>
-          <img
-            className="modal-content"
-            src={modalSrc}
-            alt="Full size"
-            onClick={(e) => e.stopPropagation()}
-          />
+          <img className="modal-content" src={modalSrc} alt="Full size" onClick={(e) => e.stopPropagation()}/>
         </div>
       )}
 
