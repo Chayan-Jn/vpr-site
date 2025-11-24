@@ -5,7 +5,16 @@ const About = () => {
   return (
     <div className="about-container">
       <section className="about-intro">
+
+        
+        <h1>
+  Welcome to Vaid PR  
+  <br />
+  <span className="tagline">Where Every Story Finds Its Spotlight</span>
+</h1>
+
         <h1>Welcome to Vaid PR Where Every Story Finds Its Spotlight</h1>
+
         <p>
           At Vaid PR, we believe that everyone has a story worth telling  and we’re here to make sure the world hears yours.
           Whether you're a business owner launching a new product, a content creator striving for recognition, or a

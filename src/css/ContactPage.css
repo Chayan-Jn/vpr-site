@@ -179,13 +179,13 @@ body {
 .newsletter-btn {
 
   width: 100%;
-  height: 14%;
+  height: 10%;
   font-weight: 700;
   transition: all 0.3s ease;
   background: linear-gradient(90deg, #5f25d1, #b785ff);
   border: none;
   color: white;
-  padding: 15px 25px;
+  /* padding: 10px 25px; */
   border-radius: 25px;
   cursor: pointer;
   margin-top: 20px;
