@@ -27,7 +27,6 @@ header h1 {
   color: #efbf04;
   text-shadow: 6px 5px 2px rgb(11, 11, 11);
 }
-
 .slider-section {
   width: 100%;
   position: relative;
@@ -58,8 +57,6 @@ header h1 {
 .slider-section:hover .slider-track {
   animation-play-state: paused;
 }
-
-
 .slide {
   flex-shrink: 0;
   padding: 0 19px;
@@ -219,3 +216,4 @@ header h1 {
   border-top: 2px dashed #201e1e;
   margin: 3px 0;
 }
+
