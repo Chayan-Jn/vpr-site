@@ -62,7 +62,7 @@ const About = () => {
         <h2>Meet Our Founders</h2>
         <div className="founders-container">
           <div className="founder-card">
-            <img src="/images/shakshi-vaid.jpg" alt="Shakshi Vaid" />
+            {/* <img src="/images/shakshi-vaid.jpg" alt="Shakshi Vaid" /> */}
             <h3>Shakshi Vaid</h3>
             <p className="role">Founder</p>
             <p>
@@ -71,7 +71,7 @@ const About = () => {
             </p>
           </div>
           <div className="founder-card">
-            <img src="/images/shalini-vaid.jpg" alt="Shalini Vaid" />
+            {/* <img src="/images/shalini-vaid.jpg" alt="Shalini Vaid" /> */}
             <h3>Shalini Vaid</h3>
             <p className="role">Co-Founder</p>
             <p>
