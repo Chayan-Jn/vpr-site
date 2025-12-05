@@ -480,3 +480,21 @@ body::-webkit-scrollbar {
   overflow-x: hidden;
 }
 
+/* === Slight size reduction for smaller screens === */
+@media (max-width: 768px) {
+  .binary-slide {
+    width: 90%;
+    height: 85%;
+    transform: scale(0.9);
+  }
+
+  .binary-grid-item,
+  .menu-item,
+  .client-showcase {
+    transform: scale(0.9);
+  }
+
+  .menu-item.large {
+    transform: scale(0.9);
+  }
+}
