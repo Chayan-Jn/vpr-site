@@ -5,14 +5,15 @@
   padding: 0;
 }
 
-html, body, .app {
+/* html, body, .app {
   height: 100vh;
   width: 100%;
   overflow: hidden;
-}
+} */
 
 .app{
-  max-height: 90vh;
+  max-height: 100vh !important;
+  overflow: hidden;
 }
 
 
@@ -187,7 +188,7 @@ nav {
 /* RIGHT SIDE */
 .hero-right {
   flex: 1;
-  background: rgba(75,0,130,0.45);
+  background:linear-gradient(to right, #6a11cb, rgb(34, 1, 91));
   padding: 3rem;
   border-radius: 28px;
   font-size: 1.4rem;
@@ -195,6 +196,7 @@ nav {
   max-width: 850px; /* wider right block */
   box-shadow: inset 0 0 25px rgba(255,255,255,0.08);
   font-family: 'Roboto', 'Lato', 'Open Sans', sans-serif; /* body text */
+  color:white;
 }
 
 
@@ -236,7 +238,10 @@ nav {
   .explore-btn { font-size: 1.3rem; padding: 1rem 2rem; }
 
   /* Right block adjustments */
-  .hero-right { padding: 2rem; font-size: 1.2rem; border-radius: 20px; }
+  .hero-right { 
+    padding: 2rem; 
+    font-size: 1.2rem;
+     border-radius: 20px; }
 
   /* Mobile menu adjustments */
   .mobile-menu { margin: 0.5rem; padding: 1rem; }
