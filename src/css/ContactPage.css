@@ -282,7 +282,7 @@ body {
 
   .map-container,
   .newsletter-box {
-    max-width: 90%;
+    max-width: 100%;
     height: auto;
   }
 
@@ -299,5 +299,18 @@ body {
     padding: 14px 0;
     font-size: 1rem;
     border-radius: 25px;
+  }
+}
+
+@media (max-width: 420px) {
+  .map-container {
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .map-container iframe {
+    width: 100%;
+    min-width: auto;
+    height: 250px;
   }
 }
