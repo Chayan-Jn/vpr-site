@@ -7,6 +7,7 @@ function App() {
   const navigate = useNavigate();
   const navItems = ["Home", "About", "Services", "Portfolio", "Clients", "Contact"];
 
+  
   return (
     <div className="app">
       {/* NAVBAR */}
