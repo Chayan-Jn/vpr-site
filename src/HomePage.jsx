@@ -59,7 +59,7 @@ function App() {
           <p className="hero-tagline">VAIDPR.COM</p>
 
           <button className="explore-btn">
-            ✨ Explore <span className="arrow">→</span>
+             Explore <span className="arrow">→</span>
           </button>
         </div>
 

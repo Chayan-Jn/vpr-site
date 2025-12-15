@@ -93,6 +93,7 @@ header h1 {
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 20px;
   padding-bottom: 2rem;
+  justify-items: center;
 }
 
 .grid-item {
@@ -134,9 +135,9 @@ header h1 {
 
 .modal-content {
   display: block;
-  max-width: 90%;
-  max-height: 90vh;
-  width: 80%;
+  /* max-width: 30%; */
+  max-height: 90%;
+  width: 30%;
   height: auto;
   border: 2px solid #00ffff;
   box-shadow: 0 0 20px #0ff;
@@ -163,8 +164,8 @@ header h1 {
 .feedback-section {
   max-width: 95%;
   margin: 40px auto;
-  padding: 2rem 1.5rem;
-  background-color: #fff;
+  padding: 0rem 1.5rem;
+  background-color: #ffffffb9;
   border-radius: 15px;
   box-shadow: 0 5px 20px rgba(0,0,0,0.15);
   font-family: 'Playfair Display', serif;
@@ -223,6 +224,8 @@ header h1 {
   .slide-content img { height: 180px; }
   .feedback-heading { font-size: 1.5rem; }
   .poster-grid-container h2 { font-size: 2rem; }
+  .grid{}
+  .grid-item{width:70%}
 
   .slider-track { 
     animation: scrollX 30s linear infinite; /* continuous slide on mobile */
